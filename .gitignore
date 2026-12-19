@@ -1,0 +1,24 @@
+# Alles Persoenliche bleibt lokal. Die Vorlage enthaelt nur Mechanik und ein fiktives Beispielprofil.
+
+# Dein Profil (Kopie von profil.beispiel/, mit deinen echten Daten)
+profil/
+
+# Erzeugte Bewerbungen, Dossiers, Upload-Ordner
+bewerbungen/*
+!bewerbungen/.gitkeep
+
+# Zeugnisse, Nachweise, Original-CVs
+Dokumente/
+
+# MCP-Konfiguration und lokale Claude-Einstellungen
+.mcp.json
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Sicherheitsnetz: Bewerbungsdateien nie committen, egal wo sie liegen
+*.docx
+*.pdf
+
+# System
+.DS_Store
+__pycache__/

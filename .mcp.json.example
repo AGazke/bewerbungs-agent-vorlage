@@ -1,0 +1,9 @@
+{
+  "//": "Kopiere diese Datei nach .mcp.json. Der Notion-Server nutzt OAuth, beim ersten Aufruf oeffnet sich der Browser zum Login. Kein Token im Klartext noetig.",
+  "mcpServers": {
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    }
+  }
+}

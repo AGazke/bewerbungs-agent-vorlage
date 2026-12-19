@@ -1,0 +1,15 @@
+{
+  "_hinweis": "Beispielwerte (fiktive Person). /setup kopiert diesen Ordner nach profil/ und ersetzt alles mit deinen Daten.",
+  "einrichtung_abgeschlossen": false,
+  "name": "Alex Muster",
+  "email": "alex.muster@example.com",
+  "telefon": "",
+  "linkedin_url": "https://www.linkedin.com/in/alex-muster-beispiel",
+  "linkedin_anzeige": "linkedin.com/in/alex-muster-beispiel",
+  "wohnort": "Musterstadt",
+  "dialogsprache": "de",
+  "bewerbungssprachen": ["de", "en"],
+  "notion_data_source_id": "",
+  "notion_url": "",
+  "dateiname_praefix": "Alex_Muster"
+}

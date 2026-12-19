@@ -1,0 +1,101 @@
+{
+  "_hinweis": "Daten fuer build_cv.py (fiktives Beispiel). Name und Kontakt kommen aus config.json. Jede Aussage muss in lebenslauf-master.md gedeckt sein. **fett** markiert fette Teile in Bullets.",
+  "de": {
+    "headline": "BWL-Student mit Schwerpunkt Supply Chain und Praxis in Operations und Strategieberatung. Verfügbar ab April 2027 für sechs Monate in {STADT}.",
+    "abschnitte": [
+      {
+        "titel": "Ausbildung",
+        "eintraege": [
+          {
+            "titel": "B.Sc. Betriebswirtschaftslehre, Hochschule Musterstadt",
+            "datum": "10/2023 – 03/2027",
+            "bullets": [
+              "Schnitt 1,7; Schwerpunkt Supply Chain Management",
+              "Tutor Statistik über zwei Semester"
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Praktika und Werkstudententätigkeit (neben dem Studium)",
+        "eintraege": [
+          {
+            "titel": "Beispiel Logistik GmbH, Musterstadt",
+            "untertitel": "Werkstudent Operations",
+            "datum": "04/2025 – heute",
+            "bullets": [
+              "**KPI-Report in Power BI** eigenständig erstellt, wöchentlich für drei Standorte; ersetzte eine manuelle Excel-Auswertung",
+              "An der Einführung eines neuen Lagerverwaltungssystems mitgewirkt (Testfälle, Schulungsunterlagen)",
+              "Analyse von Lagerprozessen unterstützt"
+            ]
+          },
+          {
+            "titel": "Muster Consulting AG, Musterstadt",
+            "untertitel": "Praktikum Strategy",
+            "datum": "08/2024 – 01/2025",
+            "bullets": [
+              "Markt- und Wettbewerbsanalysen unterstützt, u. a. Vergleich von rund 40 Wettbewerbern im Lebensmittelhandel",
+              "Präsentationsunterlagen für Kundenworkshops erstellt"
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Kenntnisse",
+        "zeilen": [
+          {"label": "Tools", "text": "Power BI, Excel (fortgeschritten), SQL und Python (Grundlagen)"},
+          {"label": "Sprachen", "text": "Deutsch (Muttersprache), Englisch (C1)"}
+        ]
+      }
+    ]
+  },
+  "en": {
+    "headline": "Business student focused on supply chain, with hands-on experience in operations and strategy consulting. Available from April 2027 for six months in {STADT}.",
+    "abschnitte": [
+      {
+        "titel": "Education",
+        "eintraege": [
+          {
+            "titel": "B.Sc. Business Administration, Musterstadt University of Applied Sciences",
+            "datum": "Oct 2023 – Mar 2027",
+            "bullets": [
+              "GPA 1.7 (German scale, 1.0 = best); major in Supply Chain Management",
+              "Statistics tutor for two semesters"
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Internships and working-student roles (alongside studies)",
+        "eintraege": [
+          {
+            "titel": "Beispiel Logistik GmbH, Musterstadt",
+            "untertitel": "Working Student Operations",
+            "datum": "Apr 2025 – today",
+            "bullets": [
+              "**Built a Power BI KPI report** independently, weekly for three sites; replaced a manual Excel analysis",
+              "Contributed to the rollout of a new warehouse management system (test cases, training material)",
+              "Supported the analysis of warehouse processes"
+            ]
+          },
+          {
+            "titel": "Muster Consulting AG, Musterstadt",
+            "untertitel": "Strategy Intern",
+            "datum": "Aug 2024 – Jan 2025",
+            "bullets": [
+              "Supported market and competitor analyses, incl. a comparison of about 40 competitors in food retail",
+              "Created presentation material for client workshops"
+            ]
+          }
+        ]
+      },
+      {
+        "titel": "Skills",
+        "zeilen": [
+          {"label": "Tools", "text": "Power BI, Excel (advanced), SQL and Python (basic)"},
+          {"label": "Languages", "text": "German (native), English (C1)"}
+        ]
+      }
+    ]
+  }
+}
